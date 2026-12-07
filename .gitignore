@@ -1,0 +1,15 @@
+# Local lesson progress
+/record.md
+
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+
+# SQL Server
+*.mdf
+*.ndf
+*.ldf
+*.bak
+*.bacpac
